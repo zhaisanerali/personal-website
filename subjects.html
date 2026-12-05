@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="subjects.title">Subjects — Zhaisan Yerali</title>
+  <meta data-i18n-meta="subjects.meta" name="description" content="Subjects completed by Zhaisan Yerali at KBTU: web development, programming, algorithms, databases and more.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f6f5c'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial' font-size='13' font-weight='bold' fill='white'%3EZY%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="avatar" aria-hidden="true">ZY</span>
+        <span>Zhaisan Yerali</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span data-i18n="menu">Menu</span>
+      </button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation" data-i18n-aria="nav.aria">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="subjects.html" aria-current="page" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="lang.aria">
+        <button type="button" data-lang="kk" aria-pressed="false">KK</button>
+        <span class="sep" aria-hidden="true">|</span>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        <span class="sep" aria-hidden="true">|</span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 data-i18n="subjects.heading">Completed subjects</h1>
+    <p class="page-intro" data-i18n="subjects.intro">Subjects I have completed at KBTU.</p>
+
+    <div class="cards-grid">
+      <article class="card fade-item">
+        <h2 data-i18n="subjects.web.name">Web Development</h2>
+        <p data-i18n="subjects.web.desc">Basics of building websites with HTML, CSS and JavaScript.</p>
+      </article>
+      <article class="card fade-item">
+        <h2 data-i18n="subjects.oop.name">Object-Oriented Programming and Design</h2>
+        <p data-i18n="subjects.oop.desc">Classes, objects and design approaches for structuring programs.</p>
+      </article>
+      <article class="card fade-item">
+        <h2 data-i18n="subjects.os.name">Operating Systems and System Programming</h2>
+        <p data-i18n="subjects.os.desc">How operating systems work and low-level system programming.</p>
+      </article>
+      <article class="card fade-item">
+        <h2 data-i18n="subjects.algo.name">Algorithms and Data Structures</h2>
+        <p data-i18n="subjects.algo.desc">Classic algorithms and data structures for solving problems efficiently.</p>
+      </article>
+      <article class="card fade-item">
+        <h2 data-i18n="subjects.db.name">Databases</h2>
+        <p data-i18n="subjects.db.desc">Designing relational databases and writing SQL queries.</p>
+      </article>
+      <article class="card fade-item">
+        <h2 data-i18n="subjects.disc.name">Discrete Structures</h2>
+        <p data-i18n="subjects.disc.desc">Logic, sets and graphs — the mathematical foundations of computer science.</p>
+      </article>
+      <article class="card fade-item">
+        <h2 data-i18n="subjects.prog.name">Programming Principles I and II</h2>
+        <p data-i18n="subjects.prog.desc">Core programming concepts and practice, from the basics to more advanced topics.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.note">Personal portfolio built with plain HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

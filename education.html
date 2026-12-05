@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="education.title">Education — Zhaisan Yerali</title>
+  <meta data-i18n-meta="education.meta" name="description" content="Education path of Zhaisan Yerali: KBTU, Computer Engineering and Software (ВТиПО), and Aliya Moldagulova school.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f6f5c'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial' font-size='13' font-weight='bold' fill='white'%3EZY%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="avatar" aria-hidden="true">ZY</span>
+        <span>Zhaisan Yerali</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span data-i18n="menu">Menu</span>
+      </button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation" data-i18n-aria="nav.aria">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" aria-current="page" data-i18n="nav.education">Education</a></li>
+          <li><a href="subjects.html" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="lang.aria">
+        <button type="button" data-lang="kk" aria-pressed="false">KK</button>
+        <span class="sep" aria-hidden="true">|</span>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        <span class="sep" aria-hidden="true">|</span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 data-i18n="education.heading">Education</h1>
+    <p class="page-intro" data-i18n="education.intro">My education path, from school to university.</p>
+
+    <article class="card fade-item">
+      <p class="card-label" data-i18n="edu.university.label">University</p>
+      <div class="icon-title">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+        <h2 data-i18n="education.kbtu.name">Kazakh-British Technical University (KBTU)</h2>
+      </div>
+      <p data-i18n="education.kbtu.detail">Major: Computer Engineering and Software (ВТиПО). Second-year student.</p>
+    </article>
+
+    <article class="card fade-item">
+      <p class="card-label" data-i18n="edu.school.label">School</p>
+      <div class="icon-title">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg>
+        <h2 data-i18n="education.school.name">Aliya Moldagulova school</h2>
+      </div>
+      <p data-i18n="education.school.detail">My previous school, where I completed my school studies.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.note">Personal portfolio built with plain HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
